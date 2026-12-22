@@ -25,6 +25,12 @@ curl -fsSL "https://raw.githubusercontent.com/Dicklesworthstone/chat_shared_conv
 - **Readable progress**: Colorized, step-based console output powered by `chalk`.
 - **Multi-provider**: Works with public shares from ChatGPT (`chatgpt.com/share`), Gemini (`gemini.google.com/share`), Grok (`grok.com/share`), and Claude (`claude.ai/share`).
 
+### Companion skill
+
+The [csctf skill](https://jeffreys-skills.md/skills/csctf?utm_source=github&utm_campaign=chat_shared_conversation_to_file) on Jeffrey's Skills.md teaches Claude Code, Codex and other coding
+agents to save ChatGPT, Gemini, Grok and Claude share links as Markdown and HTML with csctf.
+It needs a paid subscription; csctf works without it.
+
 ## 💡 Why csctf exists
 - Copy/pasting AI share links often breaks fenced code blocks, loses language hints, and produces messy filenames. csctf fixes that with stable slugs, language-preserving fences, and collision-proof outputs.
 - Exports both Markdown and a static HTML twin (no JS) for easy hosting/archiving, with normalized whitespace and cleaned citations.
